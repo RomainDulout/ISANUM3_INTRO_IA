@@ -33,6 +33,7 @@ donnees/                  les jeux de données (utilisables sans internet)
 01-donnees/               séance 1 : explorer et préparer des données
 02-regression/            séance 2 : régression linéaire et descente de gradient
 03-surapprentissage/      séance 2 (suite) : surapprentissage, validation et régularisation
+04-classification/        séance 3 : classification, prédire une panne machine
 ```
 
 Vos fichiers personnels (par exemple le tableau sauvegardé à la fin du NB01) vont dans `donnees_perso/`, créé automatiquement.
