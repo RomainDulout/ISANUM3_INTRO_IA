@@ -23,6 +23,18 @@ def test_knn(raw_accuracy, scaled_accuracy):
     )
 
 
+@test_case(points=1, success_message="✅ Les écarts-types sont justes : comparez-les d'une colonne à l'autre.")
+def test_spreads(spreads):
+    import numpy as np
+
+    X_train, X_val, X_test, y_train, y_val, y_test = ct._split_failures()
+    assert spreads is not ..., "❌ Remplacez les ... de spreads."
+    assert len(spreads) == X_train.shape[1], "❌ spreads : un écart-type par colonne de X_train, avec la méthode .std()."
+    assert np.allclose(np.asarray(spreads, dtype=float), X_train.std().to_numpy(), rtol=1e-3), (
+        "❌ spreads : l'écart-type de chaque colonne de X_train (X_train.std()), sur l'entraînement et pas sur tout df."
+    )
+
+
 @test_case(points=1, success_message="✅ La vitesse se compte en centaines de tours par minute : sans normalisation, elle écrase le couple et les températures.")
 def test_dominant(dominant_variable):
     answer = str(dominant_variable).strip().lower()
@@ -30,4 +42,4 @@ def test_dominant(dominant_variable):
         "❌ Écrivez le nom exact d'une colonne entre guillemets, par exemple \"couple\"."
     )
     assert answer != "usure", "❌ Presque : l'usure varie de 0 à 250. Regardez quelle colonne a les plus gros écarts entre deux cycles."
-    assert answer == "vitesse", "❌ Regardez les écarts entre les deux cycles : quelle colonne a les plus grands nombres ?"
+    assert answer == "vitesse", "❌ Regardez spreads : quelle colonne a le plus grand écart-type ?"

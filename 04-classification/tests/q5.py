@@ -25,3 +25,13 @@ def test_depth(tree_train_accuracies, tree_val_accuracies, best_depth):
     assert int(best_depth) == int(np.argmax(val)) + 1, (
         "❌ best_depth : la profondeur qui donne la meilleure accuracy de validation. Attention, np.argmax donne une position, pas une profondeur."
     )
+
+
+@test_case(points=1, success_message="✅ chosen_tree est prêt pour les exercices 6 et 7.")
+def test_chosen_tree(chosen_tree, tree_val_accuracies):
+    import numpy as np
+
+    assert chosen_tree is not ..., "❌ Remplacez les ... de chosen_tree."
+    assert hasattr(chosen_tree, "tree_"), "❌ chosen_tree n'est pas entraîné : appelez fit sur l'entraînement."
+    assert chosen_tree.max_depth == int(np.argmax(tree_val_accuracies)) + 1, "❌ chosen_tree : un DecisionTreeClassifier avec max_depth=best_depth."
+    assert chosen_tree.random_state == 0, "❌ chosen_tree : n'oubliez pas random_state=0, pour que tout le monde obtienne le même arbre."
