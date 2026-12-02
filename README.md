@@ -34,6 +34,7 @@ donnees/                  les jeux de données (utilisables sans internet)
 02-regression/            séance 2 : régression linéaire et descente de gradient
 03-surapprentissage/      séance 2 (suite) : surapprentissage, validation et régularisation
 04-classification/        séance 3 : classification, prédire une panne machine
+05-non-supervise/         séance 4 : non supervisé, segmenter les clients d'un grossiste
 ```
 
 Vos fichiers personnels (par exemple le tableau sauvegardé à la fin du NB01) vont dans `donnees_perso/`, créé automatiquement.
@@ -42,6 +43,8 @@ Vos fichiers personnels (par exemple le tableau sauvegardé à la fin du NB01) v
 
 - Diamonds : ggplot2, H. Wickham. Les fichiers `diamonds_sali.csv` et `diamonds_sabote.csv` en sont dérivés, avec des défauts ajoutés pour les exercices.
 - Ames Housing : D. De Cock, *Journal of Statistics Education*, 2011 (`ames_housing.csv`).
+- AI4I 2020 Predictive Maintenance : S. Matzka, UCI Machine Learning Repository, CC BY 4.0 (`ai4i2020.csv`).
+- Wholesale Customers : M. Cardoso, UCI Machine Learning Repository, 2014, CC BY 4.0 (`wholesale_customers.csv`).
 
 ## Auteur et droits
 
