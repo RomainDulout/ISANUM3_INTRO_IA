@@ -35,6 +35,7 @@ donnees/                  les jeux de données (utilisables sans internet)
 03-surapprentissage/      séance 2 (suite) : surapprentissage, validation et régularisation
 04-classification/        séance 3 : classification, prédire une panne machine
 05-non-supervise/         séance 4 : non supervisé, segmenter les clients d'un grossiste
+06-projets/               projets : trois missions clients (consigne dans PROJETS.md, données dans 06-projets/donnees/)
 ```
 
 Vos fichiers personnels (par exemple le tableau sauvegardé à la fin du NB01) vont dans `donnees_perso/`, créé automatiquement.
